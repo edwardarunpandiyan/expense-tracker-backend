@@ -18,7 +18,7 @@ def find_index(exp_id):
 
 @app.route("/")
 def home():
-    return jsonify({"status": "ok", "message": "Backend running"})
+    return jsonify({"status": "ok", "message": "Server running"})
 
 
 # GET all expenses
@@ -89,3 +89,4 @@ def delete_expense(exp_id):
 # Run the server
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+
